@@ -19,7 +19,7 @@ The app updates itself. New versions download in the background and install the 
 
 ## Share your setup
 
-Every trigger feel can be tuned on the game's page. If you get one just right, hit **Share**. You can send it as a short code or a file, or publish it to the **Community** tab, where anyone can try it with one click. Before an import, your current settings are backed up.
+Every trigger feel can be tuned on the game's page. If you get one just right, hit **Share**. You can send it as a short code or a file, or publish it to the **Community** tab, where anyone can try it with one click. Games that already have shared setups carry a small badge, and their page lists them. Before an import, your current settings are backed up.
 
 ## Found a bug? Have an idea?
 

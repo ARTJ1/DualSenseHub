@@ -79,7 +79,7 @@ def check():
     try:
         bundle = decode()
     except ValueError as e:
-        comment(f"Couldn't read this setup: {e}\n\nCopy the code again from the app (Community ??? Share your setup ??? Copy code) and edit the issue.")
+        comment(f"Couldn't read this setup: {e}\n\nCopy the code again from the app (Community → Share your setup → Copy code) and edit the issue.")
         return
     games = covers(bundle)
     if not games:
